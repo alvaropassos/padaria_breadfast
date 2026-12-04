@@ -1,0 +1,24 @@
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporarios do Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados local
+db.sqlite3
+
+# Arquivos de configuracao pessoal
+.env
+.env.*
+
+# Arquivos do editor
+.vscode/
+
+# Arquivos gerados pelo Django
+staticfiles/
+
+# Capturas de tela do relatorio
+prints_relatorio/

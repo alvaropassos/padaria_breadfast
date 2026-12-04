@@ -1,0 +1,141 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Breadfast - Padaria</title>
+
+    <link rel="stylesheet" href="{% static 'loja/style.css' %}">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <a href="/" class="logo">Breadfast</a>
+
+            <nav class="menu">
+                <a href="{% url 'inicio' %}">Início</a>
+                <a href="{% url 'cardapio' %}">Cardápio</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="tag">Sua padaria favorita</span>
+
+                <h1>
+                    O sabor de um pão fresquinho
+                    a qualquer momento!
+                </h1>
+
+                <p>
+                    Na Breadfast você encontra pães,
+                    bolos, salgados e muito mais.
+
+                    Conheça nossos produtos e faça
+                    seu pedido sem sair de casa!
+                </p>
+
+                <a href="{% url 'cardapio' %}" class="btn">
+                    Conhecer nosso cardápio
+                </a>
+
+            </div>
+
+            <div class="hero-illustration">
+                🥖
+            </div>
+
+        </section>
+
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <h2>Por que escolher a Breadfast?</h2>
+
+                <p>
+                    Mais praticidade e sabor para o seu dia.
+                </p>
+
+            </div>
+
+
+            <div class="features">
+
+                <div class="feature-card">
+
+                    <span>🥖</span>
+
+                    <h3>Produtos fresquinhos</h3>
+
+                    <p>
+                        Qualidade e sabor em cada produto.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <span>📱</span>
+
+                    <h3>Pedido fácil</h3>
+
+                    <p>
+                        Escolha seus produtos pelo nosso cardápio.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <span>⏰</span>
+
+                    <h3>Mais praticidade</h3>
+
+                    <p>
+                        Consulte os produtos sem precisar enfrentar filas.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>
+            Breadfast - Padaria
+            | Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
+

@@ -1,0 +1,324 @@
+
+/* CONFIGURACOES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+    color: #453126;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* CABECALHO */
+
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 7%;
+    border-bottom: 1px solid #eadfd2;
+}
+
+.nav-container {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #75472d;
+}
+
+.menu a {
+    color: #63452f;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #bb7b42;
+}
+
+
+/* PAGINA INICIAL */
+
+.hero {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 65px 7%;
+    background: linear-gradient(135deg, #f4e5d2, #ead1b3);
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #966039;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 18px 0;
+    color: #56351f;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #71563f;
+    margin-bottom: 25px;
+}
+
+.hero-illustration {
+    font-size: 125px;
+    background-color: #fff8ed;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+
+/* BOTOES */
+
+.btn {
+    display: inline-block;
+    background-color: #805334;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5e3a22;
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    display: block;
+    text-align: center;
+    background-color: #36875b;
+    color: white;
+    padding: 11px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #256c45;
+}
+
+
+/* SECOES */
+
+.section {
+    max-width: 1150px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #633f29;
+}
+
+.section-title p {
+    color: #806d5b;
+    margin-top: 8px;
+}
+
+
+/* DESTAQUES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(80, 50, 25, 0.07);
+}
+
+.feature-card span {
+    font-size: 40px;
+}
+
+.feature-card h3 {
+    margin: 12px 0 8px;
+    color: #70472d;
+}
+
+
+/* CABECALHO DO CARDAPIO */
+
+.page-heading {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    color: #633f29;
+}
+
+.page-heading p {
+    color: #806d5b;
+    margin-top: 8px;
+}
+
+
+/* PRODUTOS */
+
+.product-grid {
+    max-width: 1150px;
+    margin: 0 auto 60px;
+    padding: 0 25px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 13px;
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(80, 50, 25, 0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px rgba(80, 50, 25, 0.13);
+}
+
+.product-icon {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    font-size: 20px;
+    color: #70472d;
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    color: #806d5b;
+    font-size: 14px;
+}
+
+.product-price {
+    display: block;
+    color: #946039;
+    font-size: 21px;
+    margin-top: 12px;
+}
+
+
+/* RODAPE */
+
+.footer {
+    background-color: #503522;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        margin: 20px;
+        padding: 40px 25px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-illustration {
+        width: 170px;
+        height: 170px;
+        font-size: 90px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu a {
+        margin: 0 8px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+}
